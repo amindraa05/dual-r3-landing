@@ -1,14 +1,18 @@
-# Dual R3 — NAS100 Elev8 Portfolio Landing
+﻿# Dual R3 — NAS100 Elev8 Portfolio Landing
 
-Public product page for **Dual R3**, a dual-regime NAS100 research system built for Elev8 (H1).
+**Live site (free GitHub Pages):**  
+https://amindraa05.github.io/dual-r3-landing/
 
-- **Site:** Next.js (black + gold)
+Public product page for **Dual R3** (Next.js · black + gold).
+
 - **Contact:** [amindraa05@gmail.com](mailto:amindraa05@gmail.com)
-- **Private full archive** (sources, all EAs, full research): *not in this repo*
+- **No EA source** in this repo (`.mq5` / `.ex5` stay private)
 
-This repository is **landing + demo stats only**. Expert Advisor `.mq5` / `.ex5` source is **not** published here.
+## Live URL
 
----
+After the GitHub Actions deploy finishes:
+
+**https://amindraa05.github.io/dual-r3-landing/**
 
 ## Run locally
 
@@ -17,43 +21,20 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+Open http://localhost:3000 (no base path).
 
-```bash
-npm run build
-npm start
-```
+## Deploy (automatic)
 
----
+Push to `master` → workflow **Deploy GitHub Pages** builds static export and publishes.
 
-## What's included
+Manual rebuild: **Actions → Deploy GitHub Pages → Run workflow**.
 
-| Path | Purpose |
-|------|---------|
-| `app/` | Portfolio UI |
-| `public/data/r3_full.json` | Parsed MT5 KPIs / equity / yearly stats |
-| `public/reports/*.png` | Tester chart exports |
+## Notes
 
----
-
-## Highlights (research sample)
-
-From full-sample R3 tester window (deposit $4,000 model, Elev8 NAS100, Every-tick class history):
-
-- Multi-year compound path shown on the site  
-- Dual idea: **bull engine** + **dedicated bear shorts**  
-- Honest drawdown notes on the page  
-
-**Backtests are not live guarantees.** CFDs involve substantial risk of loss.
-
----
-
-## Access / purchase inquiry
-
-Email **amindraa05@gmail.com** with subject `Dual R3 Elev8 access`.
-
----
+- Production uses `basePath` `/dual-r3-landing` for GitHub Pages.
+- Local `npm run dev` uses root path `/`.
+- Private full archive: https://github.com/amindraa05/elev8-nas100-dual-final
 
 ## License
 
-© amindraa05 — portfolio showcase. All rights reserved. No redistribution of commercial rights without agreement.
+© amindraa05. Portfolio showcase. All rights reserved.

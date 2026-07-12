@@ -15,6 +15,10 @@ import {
   YAxis,
 } from "recharts";
 
+/** GitHub Pages serves under /dual-r3-landing */
+const BP = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const asset = (path: string) => `${BP}${path.startsWith("/") ? path : `/${path}`}`;
+
 function money(n: number) {
   const abs = Math.abs(n);
   const s =
@@ -430,22 +434,22 @@ export default function HomePage() {
           <div className="img-grid">
             <figure className="img-card">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/reports/equity-history.png" alt="Balance and equity history from MT5" />
+              <img src={asset("/reports/equity-history.png")} alt="Balance and equity history from MT5" />
               <figcaption>Balance / equity history (tester export)</figcaption>
             </figure>
             <figure className="img-card">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/reports/mfe-mae.png" alt="MFE MAE distribution" />
+              <img src={asset("/reports/mfe-mae.png")} alt="MFE MAE distribution" />
               <figcaption>MFE / MAE — how trades develop before exit</figcaption>
             </figure>
             <figure className="img-card">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/reports/holding.png" alt="Holding time distribution" />
+              <img src={asset("/reports/holding.png")} alt="Holding time distribution" />
               <figcaption>Holding time distribution</figcaption>
             </figure>
             <figure className="img-card">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/reports/overview.png" alt="Tester overview chart" />
+              <img src={asset("/reports/overview.png")} alt="Tester overview chart" />
               <figcaption>Overview strip from the same report pack</figcaption>
             </figure>
           </div>
@@ -538,7 +542,7 @@ export default function HomePage() {
             <a className="btn btn-primary" href="mailto:amindraa05@gmail.com?subject=Dual%20R3%20Elev8%20access">
               Email amindraa05@gmail.com
             </a>
-            <a className="btn btn-ghost" href="/data/r3_full.json" target="_blank" rel="noreferrer">
+            <a className="btn btn-ghost" href={asset("/data/r3_full.json")} target="_blank" rel="noreferrer">
               Download JSON stats
             </a>
           </div>
